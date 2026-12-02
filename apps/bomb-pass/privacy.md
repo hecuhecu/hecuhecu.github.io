@@ -2,7 +2,7 @@
 layout: legal
 title: プライバシーポリシー — 爆弾ゲーム
 permalink: /apps/bomb-pass/privacy/
-published_app: false  # 審査提出時に true へ
+published_app: true
 ---
 
 # プライバシーポリシー

@@ -2,7 +2,7 @@
 layout: app
 title: 爆弾ゲーム
 permalink: /apps/bomb-pass/
-published_app: false  # 審査提出時に true へ
+published_app: true
 slug: bomb-pass
 app_name: 爆弾ゲーム
 tagline: スマホを回して遊ぶ、時限爆弾パスのパーティーゲーム

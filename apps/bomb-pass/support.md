@@ -2,7 +2,7 @@
 layout: legal
 title: サポート — 爆弾ゲーム
 permalink: /apps/bomb-pass/support/
-published_app: false  # 審査提出時に true へ
+published_app: true
 ---
 
 # 爆弾ゲーム サポート

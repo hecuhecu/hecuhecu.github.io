@@ -2,7 +2,7 @@
 layout: legal
 title: 特定商取引法に基づく表記 — 爆弾ゲーム
 permalink: /apps/bomb-pass/tokushoho/
-published_app: false  # 審査提出時に true へ
+published_app: true
 ---
 
 # 特定商取引法に基づく表記

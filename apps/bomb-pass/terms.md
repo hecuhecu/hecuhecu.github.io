@@ -2,7 +2,7 @@
 layout: legal
 title: 利用規約 — 爆弾ゲーム
 permalink: /apps/bomb-pass/terms/
-published_app: false  # 審査提出時に true へ
+published_app: true
 ---
 
 # 利用規約
