@@ -47,4 +47,4 @@ live: false
 
 無料のままでも、リワード広告を最後まで視聴すると、その回の評価をすべて見られます。プレミアムでは広告は表示されません。
 
-年額プランには 3 日間の無料トライアルがあります。詳細は [Apple 標準の利用規約](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)および[特定商取引法に基づく表記](/apps/talkerz/tokushoho/)をご確認ください。
+年額プランには 7 日間の無料トライアルがあります。詳細は [Apple 標準の利用規約](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)および[特定商取引法に基づく表記](/apps/talkerz/tokushoho/)をご確認ください。

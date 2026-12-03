@@ -21,7 +21,7 @@ It helps us investigate faster if you include your device (model name and iOS ve
 
 No. The daily topic on the Home screen (one per day), the score on the result screen, and the script-reading warm-up are free to use.
 
-Premium (subscription) adds the six-category breakdown, overall comment, model rewrite and transcript on the result screen, all seven kinds of practice in the Practice tab, the second and later daily topics each day, and the Records tab (trend, calendar, and list). The annual plan includes a 3-day free trial.
+Premium (subscription) adds the six-category breakdown, overall comment, model rewrite and transcript on the result screen, all seven kinds of practice in the Practice tab, the second and later daily topics each day, and the Records tab (trend, calendar, and list). The annual plan includes a 7-day free trial.
 
 ### Where are my recordings sent?
 
