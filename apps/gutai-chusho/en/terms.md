@@ -48,7 +48,7 @@ A minor who uses the App must obtain the prior consent of a parent or other lega
 
 ## Section 7 Paid Plan
 
-1. A paid plan (the "Premium Plan") is required to use the App. However, Users who were already using the App for free before version 1.7.0 can continue to use the core training features free of charge. Even then, some features require the Premium Plan, including AI feedback and AI dialogue (full version), Why-type thinking training, and viewing records for the full period.
+1. A paid plan (the "Premium Plan") is required to use the App. However, Users who were already using the App for free before version 1.7.0, and Users whose free trial has ended or been cancelled, can continue to use the core training features free of charge. Even then, some features require the Premium Plan, including AI feedback and AI dialogue (full version), Why-type thinking training, and viewing records for the full period.
 2. The thinking-ability assessment in onboarding and the display of its results are available without a paid plan.
 3. The Provider may change the scope of what is available free of charge, as indicated within the App.
 

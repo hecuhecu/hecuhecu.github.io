@@ -23,11 +23,11 @@ Yes. You can see the thinking-ability assessment and its results without a subsc
 
 Premium covers the five training questions a day, the abstraction game, "Community Answers", and your incorrect questions, plus AI feedback on written answers, AI dialogue in the abstraction game (full version, up to 5 times a day), Why-type thinking training, and viewing your records for the full period.
 
-If you were already using the App for free before version 1.7.0, you can keep using the thinking-ability assessment and its results, five training questions a day, writing in the abstraction game, "Community Answers", and your incorrect questions for free (records show the last 7 days).
+If you were already using the App for free before version 1.7.0, or your free trial has ended or been cancelled, you can keep using the thinking-ability assessment and its results, five training questions a day, writing in the abstraction game, "Community Answers", and your incorrect questions for free (records show the last 7 days).
 
 ### Can I try the AI responses while staying on the free tier?
 
-Yes (for users who were already using the App for free before version 1.7.0). On the screen in the abstraction game where the AI response is locked, you can watch a rewarded ad to see a short version of the response once a day. The short version returns only "another angle". With Premium there are no ads and you get the full response.
+Yes (for users who were already using the App for free before version 1.7.0, and users whose free trial has ended or been cancelled). On the screen in the abstraction game where the AI response is locked, you can watch a rewarded ad to see a short version of the response once a day. The short version returns only "another angle". With Premium there are no ads and you get the full response.
 
 ### The AI response says it has reached today's limit
 
