@@ -7,7 +7,7 @@ published_app: true
 
 # プライバシーポリシー
 
-最終更新日: 2026 年 11 月 6 日
+最終更新日: 2026 年 12 月 12 日
 
 hecuhecu（以下「当方」）は、モバイルアプリケーション「PDF圧縮」（以下「本アプリ」）におけるユーザーのプライバシーを尊重し、その保護に努めます。本ポリシーは、本アプリにおける情報の取扱いについて説明するものです。
 
@@ -38,7 +38,7 @@ hecuhecu（以下「当方」）は、モバイルアプリケーション「PDF
 本アプリが取り扱う情報は、以下の目的にのみ利用します。
 
 - 本アプリの機能提供（PDF ファイルの圧縮と結果の表示）
-- 本アプリの品質向上およびバグ修正
+- 本アプリの品質向上およびバグ修正（利用状況の分析を含む）
 - 広告の配信および効果測定（無料版のみ）
 - 課金処理
 
@@ -67,6 +67,17 @@ hecuhecu（以下「当方」）は、モバイルアプリケーション「PDF
 - Google のサービスを使用するサイトやアプリから収集した情報の Google による使用: [https://policies.google.com/technologies/partner-sites](https://policies.google.com/technologies/partner-sites)
 
 **プレミアム（広告非表示）をご利用中のユーザーには広告を表示しません。**
+
+### 利用状況の分析 — Google Analytics for Firebase
+
+本アプリは、機能の改善と不具合の把握のため、Google LLC が提供する Google Analytics for Firebase を利用しています。以下の情報が Google のサーバー（米国）へ送信されます。
+
+- アプリ内の操作に関する情報（画面の表示、圧縮の完了、購入画面の表示、価格の読み込みに失敗したこと等）
+- アプリインスタンス ID 等の識別子、端末の種類・OS バージョン・アプリのバージョン・おおまかな地域といった技術情報
+
+**PDF の内容・ファイル名・ページの情報は送信しません。** 氏名やメールアドレス等、個人を特定する情報も送信しません。
+
+- Firebase のプライバシーとセキュリティ: [https://firebase.google.com/support/privacy](https://firebase.google.com/support/privacy)
 
 ### 課金 — RevenueCat
 
