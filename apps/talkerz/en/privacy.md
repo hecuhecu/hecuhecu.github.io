@@ -36,7 +36,7 @@ The audio and transcripts recorded in practice, the industry and job entered in 
 ### (4) Device and usage information
 
 - Device type, OS version, App version
-- How the App is used (screens viewed, practices started and completed, scores, purchase-screen views, and the like). This does not include what the User said, recordings, transcripts, or scripts
+- How the App is used (screens viewed, practices started and completed, scores, numbers such as filler-word rate and speaking pace, purchase-screen views, and the like). This does not include what the User said, recordings, transcripts, or scripts
 - An anonymous identifier randomly issued for each device (a RevenueCat anonymous ID), used to link usage with purchase information
 - Crash information (release versions only)
 - Advertising identifier (IDFA). This may be collected for ad delivery and measurement when the App is used free of charge (see Section 7)
@@ -150,4 +150,4 @@ For inquiries about this Policy, please contact:
 ---
 
 **Effective date**: November 11, 2026
-**Last updated**: November 12, 2026
+**Last updated**: December 12, 2026
