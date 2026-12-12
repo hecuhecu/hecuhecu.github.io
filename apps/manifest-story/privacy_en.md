@@ -32,7 +32,7 @@ The following information is stored only in the database and files on your devic
 
 To create a story and its audio, the following is sent to an external AI service (see Section 6).
 
-- The wish text you enter, the wish category, your name, your partner's name, the names of people close to you and their relationship to you, your job, and any additional details you enter
+- The wish text you enter, the wish category, your name, your partner's name, the names of people close to you (up to 3) and their relationship to you, your job, and any additional details you enter
 - The display language and the type of voice you selected
 - The text of the generated story (to create the audio)
 
@@ -40,11 +40,27 @@ Wish text, names, and similar input may include personal information or content 
 
 ### (4) Device and usage information
 
-- Device type, OS version, App version
-- How the App is used (screens viewed, stories generated and played, purchase-screen views, and the like). This does not include the wishes, names, or story content that the User entered
-- An anonymous identifier randomly issued for each device (a RevenueCat anonymous ID), used to link usage with purchase information
+To improve the App and fix problems, the App uses Firebase Analytics and Firebase Crashlytics, provided by Google LLC, to collect and send the following.
 
-The App does not show ads, does not collect advertising identifiers (IDFA, Advertising ID), and does not perform tracking through App Tracking Transparency.
+**Usage (Firebase Analytics)**
+
+- How the App is used: onboarding steps, the start, completion, and type of failure of story generation and playback, purchase-screen views and purchase results, consent choices, notification settings, adding wishes, and similar actions, as counts and types. The values sent are limited to predefined categories, numbers, and yes/no values
+- Information the SDK records automatically, such as first launch, sessions, App and OS updates, and in-app purchases
+- Device type, OS version, App version, language, and an approximate region (country or region level) derived from the IP address. Google Analytics does not log or store the IP address itself
+- An anonymous identifier randomly issued for each installation of the App on a device (the Firebase app instance ID and the Firebase installation ID)
+
+**Problem reports (Firebase Crashlytics)**
+
+- When the App stops or an unexpected error occurs: the type of error, a category for where it happened, the call history (stack trace), device type and OS information, and the state of the App
+- An anonymous identifier randomly issued for each installation, used to count how many users are affected (the Crashlytics installation ID)
+
+**What we do not send**: Wishes, your name, the names and relationships of your partner or people close to you, job, additional details, story text or audio, contacts, and precise location are never sent to Firebase Analytics or Firebase Crashlytics. Error message text is not sent either.
+
+This information is not linked to your name or email address, and is not used for advertising.
+
+**Linking to purchase information**: To manage purchases, the App uses an anonymous identifier randomly issued for each device (a RevenueCat anonymous ID) (see Section 2 (5)).
+
+The App does not show ads, does not collect advertising identifiers (IDFA, Advertising ID), and does not perform tracking through App Tracking Transparency. The advertising features of Firebase Analytics (ad personalization and Google signals) are not used.
 
 ### (5) Purchase information
 
@@ -65,13 +81,19 @@ The email address, the content of the inquiry, and device information that the U
 
 The App does not access the microphone, camera, photo library, location, or contacts.
 
+### (8) Setting for sending usage and problem information
+
+You can turn the sending of usage and problem information (Firebase Analytics and Firebase Crashlytics) on or off at any time with "Share usage data" in the App's Settings. Once it is off, this information is no longer sent. All features of the App work the same either way.
+
+If you are in the European Economic Area (EEA), the United Kingdom, or Switzerland (determined from your device's region setting), the App asks on first launch whether it may send this information. Nothing is sent unless you choose "Allow".
+
 ## Section 3 Purposes of Use
 
 The Provider uses the information it collects for the following purposes.
 
 1. Providing, maintaining, protecting, and improving the App
 2. Generating stories and their audio
-3. Improving the App based on analysis of how it is used
+3. Improving the App and fixing problems, based on usage analysis (Firebase Analytics) and problem reports (Firebase Crashlytics)
 4. Providing and managing subscriptions
 5. Responding to inquiries from Users
 6. Delivering notices about the App
@@ -95,18 +117,30 @@ The Provider uses the following external services to operate the App. Through th
 | --- | --- | --- | --- | --- |
 | Firebase AI Logic (Gemini API) | Google LLC (USA) | Generating story text and audio | USA | [Link](https://firebase.google.com/support/privacy) |
 | Firebase App Check | Google LLC (USA) | Preventing abuse | USA | [Link](https://firebase.google.com/support/privacy) |
-| Firebase Analytics | Google LLC (USA) | Analyzing how the App is used | USA | [Link](https://firebase.google.com/support/privacy) |
+| Firebase Analytics | Google LLC (USA) | Analyzing how the App is used, to improve it | USA | [Link](https://firebase.google.com/support/privacy) |
+| Firebase Crashlytics | Google LLC (USA) | Detecting and fixing crashes and errors | USA | [Link](https://firebase.google.com/support/privacy) |
+| Firebase Installations | Google LLC (USA) | Issuing the anonymous per-installation identifier used by the Firebase services above and by App Check | USA | [Link](https://firebase.google.com/support/privacy) |
 | RevenueCat | RevenueCat, Inc. (USA) | Managing and analyzing subscriptions | USA | [Link](https://www.revenuecat.com/privacy) |
+
+For these Firebase services, Google LLC acts as a service provider that handles information on the Provider's behalf.
 
 Regarding data transfer destinations, the services above may transfer part of a User's personal information outside Japan (to the USA and elsewhere). For an overview of the personal information protection systems of each country, please refer to the website of Japan's Personal Information Protection Commission ([https://www.ppc.go.jp/](https://www.ppc.go.jp/)).
 
+## Section 5-2 Usage and Problem Information: For Users in the EEA, UK, and Switzerland
+
+1. For users in the European Economic Area (EEA), the United Kingdom, or Switzerland, collecting and sending information through Firebase Analytics and Firebase Crashlytics is based on your consent (GDPR Art. 6(1)(a), the UK GDPR, and consent under Art. 5(3) of the ePrivacy Directive and the UK PECR).
+2. Consent is optional. You can use the App the same way without it. You can withdraw consent at any time by turning off "Share usage data" in Settings. Withdrawal does not affect the lawfulness of processing before it.
+3. This information may be transferred outside Japan, including to the USA. Google LLC states that it participates in the EU-US and Swiss-US Data Privacy Frameworks and the UK Extension (please see Google's policy).
+4. You have the rights of access, rectification, erasure, restriction, objection, data portability, and to lodge a complaint with a supervisory authority. Contact the address in Section 12. Because the identifiers are random per installation and the Provider cannot identify you from them, we may be unable to act on a request; you can stop further sending by turning the setting off and by deleting the App.
+5. The Provider is a business based in Japan and has no establishment in the EU.
+
 ## Section 6 Story Generation and the Use of AI
 
-1. The wish text, wish category, your name, your partner's name, the names of people close to you and their relationship to you, job, additional details, display language, and the type of voice you selected are sent to Google's Gemini (Firebase AI Logic) in order to generate the story text. The text of the generated story is then sent to Gemini again in order to generate the audio.
+1. The wish text, wish category, your name, your partner's name, the names of people close to you (up to 3) and their relationship to you, job, additional details, display language, and the type of voice you selected are sent to Google's Gemini (Firebase AI Logic) in order to generate the story text. The text of the generated story is then sent to Gemini again in order to generate the audio.
 2. No identifying information such as an email address is attached when data is sent. However, whatever the User types into fields such as their name or their partner's name is sent as entered.
 3. The App uses the Gemini API under a paid plan, and the content sent is not used by Google to train AI models.
 4. Users should take care not to include sensitive personal information, confidential information, or content that could harm real third parties, of their own or of others, in the wish text or any input field. Entering a partner's name, the names of people close to you, or a job is optional.
-5. Apart from the features described above, the App does not send User input to any external AI service. The App also does not send wishes, names, or story content to usage analytics (Firebase Analytics).
+5. Apart from the features described above, the App does not send User input to any external AI service. The App also does not send wishes, names, or story content to usage analytics (Firebase Analytics). No such content is sent to usage and problem information services (Firebase Analytics and Firebase Crashlytics).
 6. Generated stories are works of fiction created by AI, and their accuracy and appropriateness are not guaranteed.
 
 ## Section 7 Retention Period
@@ -115,6 +149,9 @@ Regarding data transfer destinations, the services above may transfer part of a 
 2. You can delete a wish at any time from the wish list.
 3. The Provider does not store the content sent to the external AI service. How it is handled on the external service's side follows that service provider's policy.
 4. The Provider retains any other personal information only for the period necessary to achieve the purposes of use.
+5. Firebase Analytics usage data is retained for up to 14 months, in accordance with Google Analytics' data retention settings.
+6. Firebase Crashlytics problem information is retained for 90 days under Google's specifications.
+7. The anonymous identifiers issued per installation (app instance ID, Installations ID, Crashlytics installation ID) are removed from the device when you delete the App or clear its data.
 
 ## Section 8 Security Measures
 
@@ -125,6 +162,7 @@ The Provider takes necessary and appropriate measures, such as encrypting commun
 1. A User may request disclosure, correction, addition, deletion, suspension of use, or suspension of provision to third parties, of their own personal information held by the Provider.
 2. Requests under the preceding item should be sent to the contact point in Section 12. The Provider will verify the requester's identity and respond in accordance with applicable law.
 3. Data on the device can be deleted through operations in the App or by deleting the App.
+4. For rights of users in the EEA, UK, and Switzerland, see Section 5-2, item 4.
 
 ## Section 10 Use by Minors
 
@@ -144,4 +182,4 @@ For inquiries about this Policy, please contact:
 ---
 
 **Effective date**: November 16, 2026
-**Last updated**: November 19, 2026
+**Last updated**: December 12, 2026
