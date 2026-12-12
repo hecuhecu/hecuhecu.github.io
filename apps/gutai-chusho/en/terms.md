@@ -48,7 +48,7 @@ A minor who uses the App must obtain the prior consent of a parent or other lega
 
 ## Section 7 Paid Plan
 
-1. The core training features of the App are free to use. Some features require a paid plan (the "Premium Plan"), including AI feedback and AI dialogue (full version), Why-type thinking training, and viewing records for the full period.
+1. A paid plan (the "Premium Plan") is required to use the App. However, Users who were already using the App for free before version 1.7.0, and Users whose free trial has ended or been cancelled, can continue to use the core training features free of charge. Even then, some features require the Premium Plan, including AI feedback and AI dialogue (full version), Why-type thinking training, and viewing records for the full period.
 2. The thinking-ability assessment in onboarding and the display of its results are available without a paid plan.
 3. The Provider may change the scope of what is available free of charge, as indicated within the App.
 
@@ -67,7 +67,7 @@ A minor who uses the App must obtain the prior consent of a parent or other lega
 
 	These prices apply to new purchases on or after October 26, 2026. Users who subscribed or started a free trial on or before October 25, 2026 continue to renew at the price in effect at that time ($70.00 / year, $10.00 / month in the United States).
 
-2. The annual plan includes a 7-day free trial. The free trial applies only to Users who have not previously used a free trial of the App.
+2. The annual plan includes a 14-day free trial. The free trial applies only to Users who have not previously used a free trial of the App.
 3. **If auto-renewal is not turned off at least 24 hours before the end of the free trial period, the annual plan price is charged at the end of that period.** Any unused portion of a free trial period is forfeited when the User purchases a subscription.
 4. The monthly plan and the annual plan are auto-renewing subscriptions. The subscription renews automatically unless auto-renewal is turned off at least 24 hours before the end of the current period. The account is charged for renewal within 24 hours prior to the end of the current period, at the price stated above.
 5. Payment is charged to the payment method registered to the User's Apple ID account upon confirmation of purchase.
